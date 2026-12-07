@@ -3,6 +3,7 @@
 ![Simulatore: Logicly](https://img.shields.io/badge/simulatore-Logicly-1f6feb)
 ![Architettura: 5 bit](https://img.shields.io/badge/ALU-5%20bit-success)
 ![Corso: Architettura degli Elaboratori](https://img.shields.io/badge/corso-Architettura%20degli%20Elaboratori-orange)
+![Licenza: MIT](https://img.shields.io/badge/licenza-MIT-blue)
 
 Calcolatrice digitale progettata **da zero con sole porte logiche** (AND, OR, NOT, XOR) e flip-flop, simulata in [Logicly](https://logic.ly/).
 Esegue **somma, sottrazione e moltiplicazione** su operandi a 5 bit, con tastiera a contatore, memoria del risultato, rilevazione dell'overflow e visualizzazione in decimale su display a 7 segmenti.
@@ -23,6 +24,7 @@ Esegue **somma, sottrazione e moltiplicazione** su operandi a 5 bit, con tastier
 - [Struttura del repository](#struttura-del-repository)
 - [Limiti noti e sviluppi futuri](#limiti-noti-e-sviluppi-futuri)
 - [Autore](#autore)
+- [Licenza](#licenza)
 
 ## Funzionalità
 
@@ -93,6 +95,7 @@ UNICALC/
 ├── docs/
 │   └── UNICALC_Relazione.pdf  # Relazione tecnica (tabelle di verità, schemi, scelte progettuali)
 ├── img/                       # Immagini usate in questo README
+├── LICENSE
 └── README.md
 ```
 
@@ -111,3 +114,7 @@ Possibili evoluzioni:
 ## Autore
 
 **Davide Senette**: progetto per il corso di *Architettura degli Elaboratori* (A.A. 2021/2022), Corso di Laurea in Informatica Applicata e Data Analytics, Università degli Studi di Cagliari.
+
+## Licenza
+
+Distribuito con licenza [MIT](LICENSE).
